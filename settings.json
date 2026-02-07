@@ -1,0 +1,7 @@
+{
+    "difficulty": "легкий",
+    "volume": 50,
+    "music_enabled": true,
+    "host": "localhost",
+    "port": "8080"
+}
